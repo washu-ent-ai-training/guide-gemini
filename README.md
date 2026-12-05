@@ -72,7 +72,8 @@ Then refine: ask for changes, alternatives, or what it might have missed.
 
 ## Good to know
 
-- **Chat history is managed by WashU** and kept for a set period. See [Gemini at WashU](https://it.washu.edu/gemini/) for details.
+- **Use the minimum data needed.** Share only what the task requires, especially anything you want to protect.
+- **Delete chats when you're done.** WashU manages Gemini chat history and keeps it for a set period, so delete conversations you no longer need. See [Gemini at WashU](https://it.washu.edu/gemini/) for details.
 - **Use it for university work only**, as WashU's page describes.
 - **Gemini Notebook and Gemini have different approvals.** Check [ai.wustl.edu](https://ai.wustl.edu/) before you add sensitive data to either.
 - **Coding tools:** WashU doesn't currently list Google's AI coding tools (such as Gemini Code Assist or Antigravity). For AI coding at WashU, see [Claude Code at WashU](https://github.com/washu-ent-ai-training/guide-claude-code-at-washu), [Codex at WashU](https://github.com/washu-ent-ai-training/guide-codex-at-washu), or [GitHub Copilot at WashU](https://github.com/washu-ent-ai-training/guide-github-copilot).
