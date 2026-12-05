@@ -91,4 +91,4 @@ Then refine: ask for changes, alternatives, or what it might have missed.
 ---
 
 <p align="center"><sub><b>DRAFT</b> · WashU IT Enterprise AI · Washington University in St. Louis<br>
-Not affiliated with or endorsed by Google. Read-only; issues and pull requests aren't monitored.</sub></p>
+Not affiliated with or endorsed by Google. Read-only. For WashU internal use; see <a href="LICENSE">LICENSE</a>.</sub></p>
